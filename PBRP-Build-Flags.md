@@ -2,7 +2,7 @@ This section provides custom PBRP Build Flags that can be used while building fo
 
 PBRP Official Support
 ======
-Using this flag a device can be marked for official build and hence auto deployment of the build (if proper rights).
+Using this flag a device can be marked for official build and hence auto deployment (if proper rights are given).
 
 `PB_OFFICIAL := TRUE`
 > **NOTE**: Official flags are always tested against the device tree for verification.
