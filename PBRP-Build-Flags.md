@@ -1,6 +1,6 @@
 This section provides custom PBRP Build Flags that can be used while building for devices. These flags are expected to used inside `BoardConfig.mk` of your device tree.
 
-PBRP GO Support
+PBRP GO Support `DEPRECIATED in 3.0.0`
 ======
 PBRP GO is a lite version of the real PBRP for devices like mtk which have limited recovery partition size. The recovery built will only support limited themes.
 
